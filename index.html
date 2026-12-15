@@ -181,7 +181,7 @@
     h2 {
       margin: 0 0 40px;
       font-family: var(--serif);
-      font-size: clamp(42px, 6vw, 92px);
+      font-size: clamp(42px, 5vw, 76px);
       font-weight: 400;
       letter-spacing: -0.04em;
       line-height: 0.9;
@@ -199,8 +199,8 @@
 
     .section {
       display: grid;
-      grid-template-columns: minmax(180px, 0.38fr) minmax(0, 1fr);
-      gap: clamp(48px, 9vw, 150px);
+      grid-template-columns: minmax(320px, 0.52fr) minmax(0, 1fr);
+      gap: clamp(48px, 7vw, 112px);
       padding: clamp(72px, 10vw, 150px) 0;
       border-top: 1px solid var(--line);
     }
@@ -213,6 +213,8 @@
 
     .section-heading h2 {
       margin-bottom: 0;
+      font-size: clamp(38px, 4.1vw, 68px);
+      overflow-wrap: break-word;
     }
 
     .entries {
@@ -379,7 +381,7 @@
       }
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 1100px) {
       .masthead {
         grid-template-columns: 1fr;
         min-height: auto;
@@ -501,6 +503,13 @@
         <h2 id="experiencia-title">Experiencia</h2>
       </div>
       <ol class="entries">
+        <li class="entry" data-reveal>
+          <time class="meta">Diciembre 2026 — Presente</time>
+          <div>
+            <h3>Prácticas Universitarias · 350h</h3>
+            <p>Patronato Provincial de Turismo · Cádiz · UCA</p>
+          </div>
+        </li>
         <li class="entry" data-reveal>
           <time class="meta" datetime="2026-03">Marzo 2026 — Junio 2026</time>
           <div>

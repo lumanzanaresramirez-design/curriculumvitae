@@ -14,6 +14,7 @@ Crea una página web personal tipo portafolio/currículum en HTML y CSS (o React
 ### Contenido a incluir (integrado en el diseño editorial):
 - **Perfil:** Persona responsable, resolutiva y con gran capacidad de adaptación, enfocada en el crecimiento personal y profesional compaginando formación superior con experiencia laboral en turismo y hostelería.
 - **Experiencia:**
+  - Prácticas Universitarias (UCA - 350h) — Patronato Provincial de Turismo, Cádiz (Diciembre 2026 - Presente)
   - Camarera / Barmaid — Restaurante Casa Jose Luis, Puerto Real (Marzo 2026 - Junio 2026)
   - Recepción — Gran Hotel Ciudad del Sur, Puerto Real (Abril 2026)
   - Prácticas Universitarias (UCA - 300h) — Patronato Provincial de Turismo, Cádiz (Diciembre 2025 - Febrero 2026)
