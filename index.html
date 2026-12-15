@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Currículum de Lucía Manzanares Ramírez, estudiante de Máster en Dirección Turística y profesional del sector turístico y hostelero.">
+  <title>Lucía Manzanares Ramírez — Currículum</title>
+  <style>
+    :root {
+      --ink: #000000;
+      --paper: #ffffff;
+      --muted: #757575;
+      --line: #e5e5e5;
+      --serif: "Bodoni 72", Didot, "Bodoni MT", "Times New Roman", serif;
+      --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      line-height: 1.5;
+      text-rendering: optimizeLegibility;
+    }
+
+    body::after {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      background: var(--paper);
+      content: "";
+      pointer-events: none;
+      animation: page-reveal 0.8s cubic-bezier(0.76, 0, 0.24, 1) forwards;
+      transform-origin: top;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 0.35em;
+    }
+
+    a:focus-visible {
+      outline: 1px solid var(--ink);
+      outline-offset: 5px;
+    }
+
+    .page {
+      width: min(100%, 1600px);
+      margin: 0 auto;
+      padding: 42px clamp(24px, 6vw, 96px) 72px;
+    }
+
+    .masthead {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 48px;
+      align-items: start;
+      min-height: 33vh;
+      padding-bottom: 48px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .identity {
+      max-width: 820px;
+    }
+
+    .eyebrow,
+    .section-number,
+    .meta,
+    .contact,
+    .language-level,
+    .footer {
+      font-size: 10px;
+      font-weight: 400;
+      letter-spacing: 0.18em;
+      line-height: 1.7;
+      text-transform: uppercase;
+    }
+
+    .eyebrow {
+      margin: 0 0 24px;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(52px, 8.2vw, 126px);
+      font-weight: 400;
+      letter-spacing: -0.055em;
+      line-height: 0.78;
+      text-transform: uppercase;
+    }
+
+    h1 span {
+      display: block;
+      margin-left: clamp(28px, 8vw, 140px);
+    }
+
+    .contact {
+      display: grid;
+      gap: 6px;
+      min-width: 220px;
+      margin: 0;
+      padding-top: 4px;
+      text-align: right;
+    }
+
+    .contact a,
+    .contact span {
+      display: block;
+    }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(260px, 0.72fr) minmax(280px, 1fr);
+      gap: clamp(48px, 9vw, 150px);
+      align-items: end;
+      padding: clamp(72px, 12vw, 180px) 0;
+    }
+
+    .portrait-wrap {
+      position: relative;
+      width: min(100%, 520px);
+      margin-left: clamp(0px, 5vw, 80px);
+      overflow: hidden;
+      background: #f3f3f3;
+      border-radius: 50%;
+    }
+
+    .portrait-wrap::after {
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgb(0 0 0 / 8%);
+      content: "";
+      pointer-events: none;
+    }
+
+    .portrait {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: 50% 40%;
+      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .portrait-wrap:hover .portrait {
+      transform: scale(1.018);
+    }
+
+    .profile {
+      max-width: 650px;
+      padding-bottom: 4%;
+    }
+
+    .section-number {
+      display: block;
+      margin-bottom: 24px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 0 0 40px;
+      font-family: var(--serif);
+      font-size: clamp(42px, 6vw, 92px);
+      font-weight: 400;
+      letter-spacing: -0.04em;
+      line-height: 0.9;
+      text-transform: uppercase;
+    }
+
+    .profile p {
+      max-width: 580px;
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(21px, 2.1vw, 34px);
+      font-weight: 400;
+      line-height: 1.28;
+    }
+
+    .section {
+      display: grid;
+      grid-template-columns: minmax(180px, 0.38fr) minmax(0, 1fr);
+      gap: clamp(48px, 9vw, 150px);
+      padding: clamp(72px, 10vw, 150px) 0;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-heading {
+      position: sticky;
+      top: 32px;
+      align-self: start;
+    }
+
+    .section-heading h2 {
+      margin-bottom: 0;
+    }
+
+    .entries {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .entry {
+      display: grid;
+      grid-template-columns: minmax(130px, 0.36fr) minmax(0, 1fr);
+      gap: 32px;
+      padding: 28px 0 32px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .entry:first-child {
+      padding-top: 0;
+    }
+
+    .entry:last-child {
+      border-bottom: 0;
+    }
+
+    .entry h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(22px, 2.2vw, 34px);
+      font-weight: 400;
+      line-height: 1.15;
+    }
+
+    .entry p,
+    .entry .meta {
+      margin: 0;
+    }
+
+    .entry p {
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .meta {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .course-list {
+      display: grid;
+      gap: 0;
+    }
+
+    .course {
+      display: grid;
+      grid-template-columns: 52px minmax(0, 1fr);
+      gap: 24px;
+      align-items: baseline;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .course:last-child {
+      border-bottom: 0;
+    }
+
+    .course span:first-child {
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.18em;
+    }
+
+    .course h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: clamp(22px, 2.1vw, 32px);
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    .language-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(40px, 8vw, 120px);
+    }
+
+    .language {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .language-name {
+      font-family: var(--serif);
+      font-size: clamp(22px, 2.1vw, 32px);
+    }
+
+    .language-level {
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .competence-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 clamp(40px, 8vw, 120px);
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .competence-list li {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+      font-family: var(--serif);
+      font-size: clamp(20px, 1.8vw, 28px);
+      line-height: 1.25;
+    }
+
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      padding-top: 32px;
+      border-top: 1px solid var(--ink);
+      color: var(--muted);
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.8s ease, transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes page-reveal {
+      to {
+        transform: scaleY(0);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+
+      [data-reveal] {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    @media (max-width: 900px) {
+      .masthead {
+        grid-template-columns: 1fr;
+        min-height: auto;
+      }
+
+      .contact {
+        min-width: 0;
+        text-align: left;
+      }
+
+      h1 span {
+        margin-left: 0;
+      }
+
+      .intro,
+      .section {
+        grid-template-columns: 1fr;
+      }
+
+      .intro {
+        gap: 56px;
+      }
+
+      .portrait-wrap {
+        width: min(88%, 500px);
+        margin: 0 auto;
+      }
+
+      .profile {
+        padding-bottom: 0;
+      }
+
+      .section-heading {
+        position: static;
+      }
+
+      .section-heading h2 {
+        font-size: clamp(42px, 13vw, 72px);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .page {
+        padding: 24px 20px 48px;
+      }
+
+      .masthead {
+        gap: 32px;
+        padding-bottom: 32px;
+      }
+
+      h1 {
+        font-size: clamp(46px, 16vw, 78px);
+        line-height: 0.84;
+      }
+
+      .intro,
+      .section {
+        padding: 72px 0;
+      }
+
+      .entry {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .meta {
+        white-space: normal;
+      }
+
+      .language-grid,
+      .competence-list {
+        grid-template-columns: 1fr;
+      }
+
+      .footer {
+        display: grid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="identity">
+        <p class="eyebrow">Currículum / Turismo &amp; Hostelería</p>
+        <h1>Lucía <span>Manzanares</span> <span>Ramírez</span></h1>
+      </div>
+      <address class="contact">
+        <a href="mailto:lu.manz.ram@gmail.com">lu.manz.ram@gmail.com</a>
+        <a href="tel:+34670100559">670 10 05 59</a>
+        <span>Puerto Real</span>
+        <span>13/10/2003</span>
+      </address>
+    </header>
+
+    <section class="intro" aria-labelledby="perfil-title">
+      <figure class="portrait-wrap" data-reveal>
+        <img
+          class="portrait"
+          src="imagenes/imgcv.png"
+          alt="Lucía Manzanares Ramírez"
+          width="640"
+          height="640"
+          fetchpriority="high"
+          decoding="async"
+        >
+      </figure>
+      <div class="profile" data-reveal>
+        <span class="section-number">01 / Perfil</span>
+        <h2 id="perfil-title">Perfil</h2>
+        <p>Persona responsable, resolutiva y con gran capacidad de adaptación, enfocada en el crecimiento personal y profesional compaginando formación superior con experiencia laboral en turismo y hostelería.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="experiencia-title">
+      <div class="section-heading" data-reveal>
+        <span class="section-number">02 / Trayectoria</span>
+        <h2 id="experiencia-title">Experiencia</h2>
+      </div>
+      <ol class="entries">
+        <li class="entry" data-reveal>
+          <time class="meta" datetime="2026-03">Marzo 2026 — Junio 2026</time>
+          <div>
+            <h3>Camarera / Barmaid</h3>
+            <p>Restaurante Casa Jose Luis · Puerto Real</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta" datetime="2026-04">Abril 2026</time>
+          <div>
+            <h3>Recepción</h3>
+            <p>Gran Hotel Ciudad del Sur · Puerto Real</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta" datetime="2025-12">Diciembre 2025 — Febrero 2026</time>
+          <div>
+            <h3>Prácticas Universitarias · 300h</h3>
+            <p>Patronato Provincial de Turismo · Cádiz · UCA</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta">Verano 2024</time>
+          <div>
+            <h3>Departamento de Sala</h3>
+            <p>DAIA Slow Beach Hotel · Conil de la Frontera</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta" datetime="2023-09">Septiembre 2023 — Julio 2024</time>
+          <div>
+            <h3>Camarera / Barmaid</h3>
+            <p>Ron de Mar · Puerto Real</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta" datetime="2022-05">Mayo 2022 — Marzo 2023</time>
+          <div>
+            <h3>Camarera / Barmaid</h3>
+            <p>El Levante · Puerto Real</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta" datetime="2022-01">Enero 2022 — Mayo 2022</time>
+          <div>
+            <h3>Ayudante de Cocina</h3>
+            <p>La Segunda del Lulu · Puerto Real</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="formacion-title">
+      <div class="section-heading" data-reveal>
+        <span class="section-number">03 / Estudios</span>
+        <h2 id="formacion-title">Formación</h2>
+      </div>
+      <ol class="entries">
+        <li class="entry" data-reveal>
+          <time class="meta">2026 — Presente</time>
+          <div>
+            <h3>Máster en Dirección Turística</h3>
+            <p>Universidad de Cádiz</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta">2022 — 2026</time>
+          <div>
+            <h3>Grado en Turismo</h3>
+            <p>Universidad de Cádiz</p>
+          </div>
+        </li>
+        <li class="entry" data-reveal>
+          <time class="meta">2019 — 2021</time>
+          <div>
+            <h3>Bachillerato Ciencias Tecnológicas</h3>
+            <p>I.E.S. Profesor Antonio Muro</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" aria-labelledby="complementaria-title">
+      <div class="section-heading" data-reveal>
+        <span class="section-number">04 / Complementaria</span>
+        <h2 id="complementaria-title">Cursos</h2>
+      </div>
+      <div>
+        <p class="meta" data-reveal>Andalucía Nexus · 150h por curso</p>
+        <div class="course-list">
+          <article class="course" data-reveal>
+            <span>01</span>
+            <h3>Influencer Turístico: Herramientas Multimedia</h3>
+          </article>
+          <article class="course" data-reveal>
+            <span>02</span>
+            <h3>Marketing Inteligente para el Turismo: IA y Automatización</h3>
+          </article>
+          <article class="course" data-reveal>
+            <span>03</span>
+            <h3>Estrategias en Redes Sociales y Branding Turístico</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="idiomas-title">
+      <div class="section-heading" data-reveal>
+        <span class="section-number">05 / Comunicación</span>
+        <h2 id="idiomas-title">Idiomas</h2>
+      </div>
+      <div class="language-grid">
+        <div class="language" data-reveal>
+          <span class="language-name">Español</span>
+          <span class="language-level">Nativo</span>
+        </div>
+        <div class="language" data-reveal>
+          <span class="language-name">Inglés</span>
+          <span class="language-level">B2 Cambridge</span>
+        </div>
+        <div class="language" data-reveal>
+          <span class="language-name">Francés</span>
+          <span class="language-level">B1 DELF/DALF</span>
+        </div>
+        <div class="language" data-reveal>
+          <span class="language-name">Alemán</span>
+          <span class="language-level">A1</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="competencias-title">
+      <div class="section-heading" data-reveal>
+        <span class="section-number">06 / Capacidades</span>
+        <h2 id="competencias-title">Competencias &amp; Otros</h2>
+      </div>
+      <ul class="competence-list">
+        <li data-reveal>Software hotelero · Horizontel</li>
+        <li data-reveal>Plataformas de reservas</li>
+        <li data-reveal>Herramientas de IA</li>
+        <li data-reveal>Paquete Office</li>
+        <li data-reveal>Canva</li>
+        <li data-reveal>Atención al cliente</li>
+        <li data-reveal>Carné de conducir B</li>
+        <li data-reveal>Disponibilidad mañanas / fines de semana</li>
+      </ul>
+    </section>
+
+    <footer class="footer">
+      <span>Lucía Manzanares Ramírez</span>
+      <span>Currículum · 2026</span>
+    </footer>
+  </main>
+
+  <script>
+    const revealElements = document.querySelectorAll("[data-reveal]");
+
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver((entries, currentObserver) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-visible");
+          currentObserver.unobserve(entry.target);
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: "0px 0px -40px"
+      });
+
+      revealElements.forEach((element) => observer.observe(element));
+    } else {
+      revealElements.forEach((element) => element.classList.add("is-visible"));
+    }
+  </script>
+</body>
+</html>
