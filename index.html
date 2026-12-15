@@ -132,7 +132,7 @@
       display: grid;
       grid-template-columns: minmax(260px, 0.72fr) minmax(280px, 1fr);
       gap: clamp(48px, 9vw, 150px);
-      align-items: end;
+      align-items: center;
       padding: clamp(72px, 12vw, 180px) 0;
     }
 
@@ -169,7 +169,6 @@
 
     .profile {
       max-width: 650px;
-      padding-bottom: 4%;
     }
 
     .section-number {
@@ -199,7 +198,7 @@
 
     .section {
       display: grid;
-      grid-template-columns: minmax(320px, 0.52fr) minmax(0, 1fr);
+      grid-template-columns: minmax(360px, 0.58fr) minmax(0, 1fr);
       gap: clamp(48px, 7vw, 112px);
       padding: clamp(72px, 10vw, 150px) 0;
       border-top: 1px solid var(--line);
@@ -213,8 +212,9 @@
 
     .section-heading h2 {
       margin-bottom: 0;
-      font-size: clamp(38px, 4.1vw, 68px);
-      overflow-wrap: break-word;
+      font-size: clamp(38px, 3.7vw, 62px);
+      overflow-wrap: normal;
+      word-break: normal;
     }
 
     .entries {
